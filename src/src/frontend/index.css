@@ -1,0 +1,90 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+    --radius: 0.5rem;
+    --background: 1 0 0;
+    --foreground: 0.15 0 0;
+    --card: 0.98 0 0;
+    --card-foreground: 0.15 0 0;
+    --popover: 1 0 0;
+    --popover-foreground: 0.15 0 0;
+    --primary: 0.55 0.25 328;
+    --primary-foreground: 1 0 0;
+    --secondary: 0.15 0 0;
+    --secondary-foreground: 1 0 0;
+    --muted: 0.95 0.01 270;
+    --muted-foreground: 0.45 0.02 270;
+    --accent: 0.70 0.20 328;
+    --accent-foreground: 1 0 0;
+    --destructive: 0.55 0.22 25;
+    --destructive-foreground: 1 0 0;
+    --border: 0.90 0.02 270;
+    --input: 0.90 0.02 270;
+    --ring: 0.55 0.25 328;
+    --chart-1: 0.55 0.25 328;
+    --chart-2: 0.50 0.15 250;
+    --chart-3: 0.45 0.12 200;
+    --chart-4: 0.60 0.18 300;
+    --chart-5: 0.65 0.20 340;
+    --sidebar: 0.98 0 0;
+    --sidebar-foreground: 0.15 0 0;
+    --sidebar-primary: 0.55 0.25 328;
+    --sidebar-primary-foreground: 1 0 0;
+    --sidebar-accent: 0.95 0.01 270;
+    --sidebar-accent-foreground: 0.15 0 0;
+    --sidebar-border: 0.90 0.02 270;
+    --sidebar-ring: 0.55 0.25 328;
+  }
+
+  .dark {
+    color-scheme: dark;
+    --background: 0.12 0.01 270;
+    --foreground: 0.95 0 0;
+    --card: 0.18 0.02 270;
+    --card-foreground: 0.95 0 0;
+    --popover: 0.16 0.02 270;
+    --popover-foreground: 0.95 0 0;
+    --primary: 0.65 0.25 328;
+    --primary-foreground: 0.98 0 0;
+    --secondary: 0.25 0.02 270;
+    --secondary-foreground: 0.95 0 0;
+    --muted: 0.22 0.02 270;
+    --muted-foreground: 0.65 0.02 270;
+    --accent: 0.75 0.22 328;
+    --accent-foreground: 0.98 0 0;
+    --destructive: 0.60 0.22 25;
+    --destructive-foreground: 0.98 0 0;
+    --border: 0.25 0.02 270;
+    --input: 0.25 0.02 270;
+    --ring: 0.65 0.25 328;
+    --chart-1: 0.65 0.25 328;
+    --chart-2: 0.55 0.15 250;
+    --chart-3: 0.50 0.12 200;
+    --chart-4: 0.65 0.18 300;
+    --chart-5: 0.70 0.20 340;
+    --sidebar: 0.18 0.02 270;
+    --sidebar-foreground: 0.95 0 0;
+    --sidebar-primary: 0.65 0.25 328;
+    --sidebar-primary-foreground: 0.98 0 0;
+    --sidebar-accent: 0.22 0.02 270;
+    --sidebar-accent-foreground: 0.95 0 0;
+    --sidebar-border: 0.25 0.02 270;
+    --sidebar-ring: 0.65 0.25 328;
+  }
+
+  * {
+    @apply border-border;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply bg-background text-foreground;
+  }
+}
